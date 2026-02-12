@@ -1,0 +1,14 @@
+C:\sites\ProjetoBase1\ProjetoBase1\bin\Debug\net10.0\ProjetoBase1.exe
+C:\sites\ProjetoBase1\ProjetoBase1\bin\Debug\net10.0\ProjetoBase1.deps.json
+C:\sites\ProjetoBase1\ProjetoBase1\bin\Debug\net10.0\ProjetoBase1.runtimeconfig.json
+C:\sites\ProjetoBase1\ProjetoBase1\bin\Debug\net10.0\ProjetoBase1.dll
+C:\sites\ProjetoBase1\ProjetoBase1\bin\Debug\net10.0\ProjetoBase1.pdb
+C:\sites\ProjetoBase1\ProjetoBase1\obj\Debug\net10.0\ProjetoBase1.GeneratedMSBuildEditorConfig.editorconfig
+C:\sites\ProjetoBase1\ProjetoBase1\obj\Debug\net10.0\ProjetoBase1.AssemblyInfoInputs.cache
+C:\sites\ProjetoBase1\ProjetoBase1\obj\Debug\net10.0\ProjetoBase1.AssemblyInfo.cs
+C:\sites\ProjetoBase1\ProjetoBase1\obj\Debug\net10.0\ProjetoBase1.csproj.CoreCompileInputs.cache
+C:\sites\ProjetoBase1\ProjetoBase1\obj\Debug\net10.0\ProjetoBase1.dll
+C:\sites\ProjetoBase1\ProjetoBase1\obj\Debug\net10.0\refint\ProjetoBase1.dll
+C:\sites\ProjetoBase1\ProjetoBase1\obj\Debug\net10.0\ProjetoBase1.pdb
+C:\sites\ProjetoBase1\ProjetoBase1\obj\Debug\net10.0\ProjetoBase1.genruntimeconfig.cache
+C:\sites\ProjetoBase1\ProjetoBase1\obj\Debug\net10.0\ref\ProjetoBase1.dll
